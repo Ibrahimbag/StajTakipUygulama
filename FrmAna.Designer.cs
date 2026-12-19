@@ -30,37 +30,37 @@
         {
             tabAna = new TabControl();
             tabPage1 = new TabPage();
-            dvgStajlar = new DataGridView();
+            dgvStajlar = new DataGridView();
             btnTamamla = new Button();
             btnReddet = new Button();
             btnOnayla = new Button();
             btnListele = new Button();
             cmbDurumFiltre = new ComboBox();
             tabPage2 = new TabPage();
-            dvgGecmis = new DataGridView();
+            dtpBitis = new DateTimePicker();
+            dtpBaslangic = new DateTimePicker();
+            dgvGecmis = new DataGridView();
             lblSonuc = new Label();
-            button1 = new Button();
+            btnBasvuruYap = new Button();
             cmbDanisman = new ComboBox();
             cmbFirma = new ComboBox();
             cmbOgrenci = new ComboBox();
             tabPage3 = new TabPage();
+            dgvLog = new DataGridView();
+            dgvBolumRapor = new DataGridView();
+            dgvAktif = new DataGridView();
             stsMesaj = new StatusStrip();
             lblDurum = new ToolStripStatusLabel();
-            dtpBaslangic = new DateTimePicker();
-            dtpBitis = new DateTimePicker();
-            dgvAktif = new DataGridView();
-            dgvBolumRapor = new DataGridView();
-            dgvLog = new DataGridView();
             tabAna.SuspendLayout();
             tabPage1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dvgStajlar).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvStajlar).BeginInit();
             tabPage2.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dvgGecmis).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvGecmis).BeginInit();
             tabPage3.SuspendLayout();
-            stsMesaj.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvAktif).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)dgvBolumRapor).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dgvLog).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvBolumRapor).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dgvAktif).BeginInit();
+            stsMesaj.SuspendLayout();
             SuspendLayout();
             // 
             // tabAna
@@ -77,7 +77,7 @@
             // 
             // tabPage1
             // 
-            tabPage1.Controls.Add(dvgStajlar);
+            tabPage1.Controls.Add(dgvStajlar);
             tabPage1.Controls.Add(btnTamamla);
             tabPage1.Controls.Add(btnReddet);
             tabPage1.Controls.Add(btnOnayla);
@@ -90,15 +90,14 @@
             tabPage1.TabIndex = 0;
             tabPage1.Text = "Stajlar";
             tabPage1.UseVisualStyleBackColor = true;
-            tabPage1.Click += this.tabPage1_Click;
             // 
-            // dvgStajlar
+            // dgvStajlar
             // 
-            dvgStajlar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dvgStajlar.Location = new Point(8, 249);
-            dvgStajlar.Name = "dvgStajlar";
-            dvgStajlar.Size = new Size(772, 272);
-            dvgStajlar.TabIndex = 6;
+            dgvStajlar.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvStajlar.Location = new Point(8, 249);
+            dgvStajlar.Name = "dgvStajlar";
+            dgvStajlar.Size = new Size(772, 272);
+            dgvStajlar.TabIndex = 6;
             // 
             // btnTamamla
             // 
@@ -149,9 +148,9 @@
             // 
             tabPage2.Controls.Add(dtpBitis);
             tabPage2.Controls.Add(dtpBaslangic);
-            tabPage2.Controls.Add(dvgGecmis);
+            tabPage2.Controls.Add(dgvGecmis);
             tabPage2.Controls.Add(lblSonuc);
-            tabPage2.Controls.Add(button1);
+            tabPage2.Controls.Add(btnBasvuruYap);
             tabPage2.Controls.Add(cmbDanisman);
             tabPage2.Controls.Add(cmbFirma);
             tabPage2.Controls.Add(cmbOgrenci);
@@ -163,13 +162,27 @@
             tabPage2.Text = "Yeni Başvuru";
             tabPage2.UseVisualStyleBackColor = true;
             // 
-            // dvgGecmis
+            // dtpBitis
             // 
-            dvgGecmis.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dvgGecmis.Location = new Point(8, 237);
-            dvgGecmis.Name = "dvgGecmis";
-            dvgGecmis.Size = new Size(772, 284);
-            dvgGecmis.TabIndex = 5;
+            dtpBitis.Location = new Point(298, 105);
+            dtpBitis.Name = "dtpBitis";
+            dtpBitis.Size = new Size(200, 23);
+            dtpBitis.TabIndex = 7;
+            // 
+            // dtpBaslangic
+            // 
+            dtpBaslangic.Location = new Point(298, 64);
+            dtpBaslangic.Name = "dtpBaslangic";
+            dtpBaslangic.Size = new Size(200, 23);
+            dtpBaslangic.TabIndex = 6;
+            // 
+            // dgvGecmis
+            // 
+            dgvGecmis.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvGecmis.Location = new Point(8, 237);
+            dgvGecmis.Name = "dgvGecmis";
+            dgvGecmis.Size = new Size(772, 284);
+            dgvGecmis.TabIndex = 5;
             // 
             // lblSonuc
             // 
@@ -180,14 +193,14 @@
             lblSonuc.TabIndex = 4;
             lblSonuc.Text = "Sonuç";
             // 
-            // button1
+            // btnBasvuruYap
             // 
-            button1.Location = new Point(543, 66);
-            button1.Name = "button1";
-            button1.Size = new Size(75, 62);
-            button1.TabIndex = 3;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            btnBasvuruYap.Location = new Point(543, 66);
+            btnBasvuruYap.Name = "btnBasvuruYap";
+            btnBasvuruYap.Size = new Size(75, 62);
+            btnBasvuruYap.TabIndex = 3;
+            btnBasvuruYap.Text = "button1";
+            btnBasvuruYap.UseVisualStyleBackColor = true;
             // 
             // cmbDanisman
             // 
@@ -228,6 +241,30 @@
             tabPage3.Text = "Rapor ve Log";
             tabPage3.UseVisualStyleBackColor = true;
             // 
+            // dgvLog
+            // 
+            dgvLog.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvLog.Location = new Point(3, 353);
+            dgvLog.Name = "dgvLog";
+            dgvLog.Size = new Size(775, 164);
+            dgvLog.TabIndex = 2;
+            // 
+            // dgvBolumRapor
+            // 
+            dgvBolumRapor.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvBolumRapor.Location = new Point(3, 183);
+            dgvBolumRapor.Name = "dgvBolumRapor";
+            dgvBolumRapor.Size = new Size(775, 164);
+            dgvBolumRapor.TabIndex = 1;
+            // 
+            // dgvAktif
+            // 
+            dgvAktif.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvAktif.Location = new Point(3, 13);
+            dgvAktif.Name = "dgvAktif";
+            dgvAktif.Size = new Size(775, 164);
+            dgvAktif.TabIndex = 0;
+            // 
             // stsMesaj
             // 
             stsMesaj.Items.AddRange(new ToolStripItem[] { lblDurum });
@@ -243,44 +280,6 @@
             lblDurum.Size = new Size(118, 17);
             lblDurum.Text = "toolStripStatusLabel1";
             // 
-            // dtpBaslangic
-            // 
-            dtpBaslangic.Location = new Point(298, 64);
-            dtpBaslangic.Name = "dtpBaslangic";
-            dtpBaslangic.Size = new Size(200, 23);
-            dtpBaslangic.TabIndex = 6;
-            // 
-            // dtpBitis
-            // 
-            dtpBitis.Location = new Point(298, 105);
-            dtpBitis.Name = "dtpBitis";
-            dtpBitis.Size = new Size(200, 23);
-            dtpBitis.TabIndex = 7;
-            // 
-            // dgvAktif
-            // 
-            dgvAktif.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvAktif.Location = new Point(3, 13);
-            dgvAktif.Name = "dgvAktif";
-            dgvAktif.Size = new Size(775, 164);
-            dgvAktif.TabIndex = 0;
-            // 
-            // dgvBolumRapor
-            // 
-            dgvBolumRapor.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvBolumRapor.Location = new Point(3, 183);
-            dgvBolumRapor.Name = "dgvBolumRapor";
-            dgvBolumRapor.Size = new Size(775, 164);
-            dgvBolumRapor.TabIndex = 1;
-            // 
-            // dgvLog
-            // 
-            dgvLog.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvLog.Location = new Point(3, 353);
-            dgvLog.Name = "dgvLog";
-            dgvLog.Size = new Size(775, 164);
-            dgvLog.TabIndex = 2;
-            // 
             // FrmAna
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -293,16 +292,16 @@
             Load += FrmAna_Load;
             tabAna.ResumeLayout(false);
             tabPage1.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)dvgStajlar).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvStajlar).EndInit();
             tabPage2.ResumeLayout(false);
             tabPage2.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dvgGecmis).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvGecmis).EndInit();
             tabPage3.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)dgvLog).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvBolumRapor).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dgvAktif).EndInit();
             stsMesaj.ResumeLayout(false);
             stsMesaj.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvAktif).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dgvBolumRapor).EndInit();
-            ((System.ComponentModel.ISupportInitialize)dgvLog).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -313,15 +312,15 @@
         private TabPage tabPage1;
         private TabPage tabPage2;
         private TabPage tabPage3;
-        private DataGridView dvgStajlar;
+        private DataGridView dgvStajlar;
         private Button btnTamamla;
         private Button btnReddet;
         private Button btnOnayla;
         private Button btnListele;
         private ComboBox cmbDurumFiltre;
-        private DataGridView dvgGecmis;
+        private DataGridView dgvGecmis;
         private Label lblSonuc;
-        private Button button1;
+        private Button btnBasvuruYap;
         private ComboBox cmbDanisman;
         private ComboBox cmbFirma;
         private ComboBox cmbOgrenci;
