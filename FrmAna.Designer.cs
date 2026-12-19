@@ -199,7 +199,7 @@
             btnBasvuruYap.Name = "btnBasvuruYap";
             btnBasvuruYap.Size = new Size(75, 62);
             btnBasvuruYap.TabIndex = 3;
-            btnBasvuruYap.Text = "button1";
+            btnBasvuruYap.Text = "Başvuru yap";
             btnBasvuruYap.UseVisualStyleBackColor = true;
             // 
             // cmbDanisman

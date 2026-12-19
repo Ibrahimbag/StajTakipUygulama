@@ -22,10 +22,10 @@ namespace StajTakipUygulama
 
             cmbDurumFiltre.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbDurumFiltre.Items.Clear();
-            cmbDurumFiltre.Items.AddRange(new object[]
-            {
+            cmbDurumFiltre.Items.AddRange(
+            [
                 "Tümü", "Baþvuruldu", "Onaylandý", "Reddedildi", "Tamamlandý"
-            });
+            ]);
             cmbDurumFiltre.SelectedIndex = 0;
 
             dtpBaslangic.Value = DateTime.Today;
