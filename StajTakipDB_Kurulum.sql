@@ -156,12 +156,12 @@ GO
 -- Stajlar (4 durumun her birinden en az 1 kayıt; 6 numaralı öğrencinin stajı yok)
 INSERT INTO Stajlar (OgrenciID, FirmaID, DanismanID, BaslangicTarihi, BitisTarihi, Durum)
 VALUES
-    (1, 1, 1, '2026-01-05', '2026-02-10', N'Başvuruldu'),
-    (2, 2, 3, '2026-01-10', '2026-02-15', N'Onaylandı'),
-    (3, 3, 4, '2026-02-01', '2026-03-10', N'Reddedildi'),
-    (4, 4, 2, '2026-01-15', '2026-02-20', N'Tamamlandı'),
-    (5, 5, 3, '2026-02-05', '2026-03-15', N'Başvuruldu'),
-    (7, 2, 3, '2026-01-12', '2026-02-18', N'Onaylandı');
+    (1, 1, 1, '2026-12-05', '2027-1-10', N'Başvuruldu'),
+    (2, 2, 3, '2026-12-10', '2027-2-15', N'Onaylandı'),
+    (3, 3, 4, '2026-12-01', '2027-03-10', N'Reddedildi'),
+    (4, 4, 2, '2026-11-15', '2026-12-20', N'Tamamlandı'),
+    (5, 5, 3, '2026-11-05', '2026-12-15', N'Başvuruldu'),
+    (7, 2, 3, '2026-11-12', '2026-12-18', N'Onaylandı');
 GO
 
 -- Aktif stajlar (Başvuruldu ve Onaylandı) kadar ilgili firmaların kontenjanını düşür
@@ -245,7 +245,7 @@ GO
 SELECT
     F.FirmaAdi,
     F.Sehir,
-    F.Kontenjan - COUNT(S.StajID) AS KalanKontenjan,
+    F.Kontenjan AS KalanKontenjan,
     COUNT(S.StajID) AS AktifStajyer
 FROM Firmalar AS F
 INNER JOIN Stajlar S ON S.FirmaID = F.FirmaID AND S.Durum = N'Onaylandı'
